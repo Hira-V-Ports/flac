@@ -156,13 +156,13 @@ extern "C" {
  * This does not correspond to the shared library version number, which
  * is used to determine binary compatibility.
  */
-extern FLAC_API const char *FLAC__VERSION_STRING;
+extern FLAC_API const char * const FLAC__VERSION_STRING;   /* hirav: const (a pure library: nothing writable) */
 
 /** The vendor string inserted by the encoder into the VORBIS_COMMENT block.
  *  This is a NUL-terminated ASCII string; when inserted into the
  *  VORBIS_COMMENT the trailing null is stripped.
  */
-extern FLAC_API const char *FLAC__VENDOR_STRING;
+extern FLAC_API const char * const FLAC__VENDOR_STRING;    /* hirav: const */
 
 /** The byte string representation of the beginning of a FLAC stream. */
 extern FLAC_API const FLAC__byte FLAC__STREAM_SYNC_STRING[4]; /* = "fLaC" */

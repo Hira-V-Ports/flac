@@ -104,7 +104,7 @@ extern "C" {
 #endif
 
 /** \c 1 if the library has been compiled with support for Ogg FLAC, else \c 0. */
-extern FLAC_API int FLAC_API_SUPPORTS_OGG_FLAC;
+extern FLAC_API const int FLAC_API_SUPPORTS_OGG_FLAC;   /* hirav: const */
 
 #ifdef __cplusplus
 }

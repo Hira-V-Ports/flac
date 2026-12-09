@@ -46,16 +46,16 @@
 
 #if (defined GIT_COMMIT_HASH && defined GIT_COMMIT_DATE)
 # ifdef GIT_COMMIT_TAG
-FLAC_API const char *FLAC__VERSION_STRING = GIT_COMMIT_TAG;
-FLAC_API const char *FLAC__VENDOR_STRING = "reference libFLAC " GIT_COMMIT_TAG " " GIT_COMMIT_DATE;
+FLAC_API const char * const FLAC__VERSION_STRING = GIT_COMMIT_TAG;
+FLAC_API const char * const FLAC__VENDOR_STRING = "reference libFLAC " GIT_COMMIT_TAG " " GIT_COMMIT_DATE;
 # else
-FLAC_API const char *FLAC__VERSION_STRING = "git-" GIT_COMMIT_HASH " " GIT_COMMIT_DATE;
-FLAC_API const char *FLAC__VENDOR_STRING = "reference libFLAC git-" GIT_COMMIT_HASH " " GIT_COMMIT_DATE;
+FLAC_API const char * const FLAC__VERSION_STRING = "git-" GIT_COMMIT_HASH " " GIT_COMMIT_DATE;
+FLAC_API const char * const FLAC__VENDOR_STRING = "reference libFLAC git-" GIT_COMMIT_HASH " " GIT_COMMIT_DATE;
 # endif
 #else
 /* PACKAGE_VERSION should come from configure */
-FLAC_API const char *FLAC__VERSION_STRING = PACKAGE_VERSION;
-FLAC_API const char *FLAC__VENDOR_STRING = "reference libFLAC " PACKAGE_VERSION " 20250211";
+FLAC_API const char * const FLAC__VERSION_STRING = PACKAGE_VERSION;
+FLAC_API const char * const FLAC__VENDOR_STRING = "reference libFLAC " PACKAGE_VERSION " 20250211";
 #endif
 
 FLAC_API const FLAC__byte FLAC__STREAM_SYNC_STRING[4] = { 'f','L','a','C' };
