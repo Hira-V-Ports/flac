@@ -65,5 +65,5 @@ tool: information, MD5 check, WAV in and out, benchmarks, a conformance run over
 ## Licence
 
 libFLAC is under the BSD-3-Clause licence in `COPYING.Xiph`. Hira-V's glue in the Hira-V tree is under the Mozilla
-Public License 2.0. This repository has no `LICENSE.txt` yet: the licence of Hira-V's own files here (`hirav/` and
-this file) is not yet recorded.
+Public License 2.0. Hira-V's own files here (`hirav/`, `port.cfg`, `LICENSE.txt` and this file) are under the Mozilla Public License 2.0
+too; `LICENSE.txt` says which licence covers which part of this repository.
